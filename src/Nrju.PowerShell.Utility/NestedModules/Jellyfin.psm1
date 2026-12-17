@@ -30,9 +30,7 @@ function ConvertTo-JellyfinVideo {
         $Subtitle
     )
 
-    if(-not (Get-Command ffmpeg -ErrorAction SilentlyContinue)) {
-        Write-Error 'The `ffmpeg` command not found.' -ErrorAction Stop
-    }
+    Assert-Command 'ffmpeg'
 
     #
     # Video/audio extraction and conversion
