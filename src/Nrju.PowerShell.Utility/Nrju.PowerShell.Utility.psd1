@@ -21,16 +21,16 @@ ModuleVersion = '0.0.1'
 GUID = '47967a97-ebf6-443b-9366-ab57f908642e'
 
 # Author of this module
-Author = 'Rodion Novoselov'
+Author = 'nrju'
 
 # Company or vendor of this module
-CompanyName = 'Rodion Novoselov'
+CompanyName = 'nrju'
 
 # Copyright statement for this module
-Copyright = '(c) Rodion Novoselov. All rights reserved.'
+Copyright = '(c) 2026 nrju'
 
 # Description of the functionality provided by this module
-# Description = ''
+Description = 'PowerShell utilities.'
 
 # Minimum version of the PowerShell engine required by this module
 # PowerShellVersion = ''
@@ -66,16 +66,16 @@ Copyright = '(c) Rodion Novoselov. All rights reserved.'
 # FormatsToProcess = @()
 
 # Modules to import as nested modules of the module specified in RootModule/ModuleToProcess
-# NestedModules = @()
+NestedModules = 'NestedModules/Jellyfin.psm1'
 
 # Functions to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no functions to export.
-FunctionsToExport = @()
+FunctionsToExport = 'ConvertTo-JellyfinVideo'
 
 # Cmdlets to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no cmdlets to export.
 CmdletsToExport = @()
 
 # Variables to export from this module
-VariablesToExport = '*'
+VariablesToExport = @()
 
 # Aliases to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no aliases to export.
 AliasesToExport = @()
@@ -129,4 +129,3 @@ PrivateData = @{
 # DefaultCommandPrefix = ''
 
 }
-
