@@ -37,7 +37,7 @@ function Start-VSCode {
     )
 
     begin {
-        Assert-CodeInstalled
+        Assert-Command 'code'
 
         if($PSCmdlet.ParameterSetName -eq 'ByPath') {
             $paths = @{}
@@ -61,5 +61,3 @@ function Start-VSCode {
         }
     }
 }
-
-Set-Alias sacode Start-VSCode

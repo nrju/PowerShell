@@ -67,15 +67,19 @@ Description = 'PowerShell utilities.'
 
 # Modules to import as nested modules of the module specified in RootModule/ModuleToProcess
 NestedModules = `
+    'NestedModules/Alias.psm1',
     'NestedModules/Assert.psm1',
-    'NestedModules/Jellyfin.psm1'
+    'NestedModules/Jellyfin.psm1',
+    'NestedModules/VSCode.psm1'
 
 # Functions to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no functions to export.
 FunctionsToExport = `
     # Assert.psm1
     'Assert-Command',
     # Jellyfin.psm1
-    'ConvertTo-JellyfinVideo'
+    'ConvertTo-JellyfinVideo',
+    # VSCode
+    'Start-VSCode'
 
 # Cmdlets to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no cmdlets to export.
 CmdletsToExport = @()
@@ -84,7 +88,9 @@ CmdletsToExport = @()
 VariablesToExport = @()
 
 # Aliases to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no aliases to export.
-AliasesToExport = @()
+AliasesToExport = `
+    # VSCode
+    'sacode'
 
 # DSC resources to export from this module
 # DscResourcesToExport = @()
