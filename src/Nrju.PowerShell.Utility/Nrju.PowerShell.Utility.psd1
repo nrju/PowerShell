@@ -70,7 +70,8 @@ NestedModules = `
     'NestedModules/Alias.psm1',
     'NestedModules/Assert.psm1',
     'NestedModules/Jellyfin.psm1',
-    'NestedModules/VSCode.psm1'
+    'NestedModules/VSCode.psm1',
+    'NestedModules/Environment.psm1'
 
 # Functions to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no functions to export.
 FunctionsToExport = `
@@ -79,7 +80,11 @@ FunctionsToExport = `
     # Jellyfin.psm1
     'ConvertTo-JellyfinVideo',
     # VSCode
-    'Start-VSCode'
+    'Start-VSCode',
+    # Environment
+    'Get-EnvironmentVariable', 'Set-EnvironmentVariable', 'Remove-EnvironmentVariable',
+        'Reset-PathEnvironmentVariable'
+
 
 # Cmdlets to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no cmdlets to export.
 CmdletsToExport = @()
@@ -90,7 +95,10 @@ VariablesToExport = @()
 # Aliases to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no aliases to export.
 AliasesToExport = `
     # VSCode
-    'sacode'
+    'sacode',
+    # Environment
+    'genv', 'senv', 'renv', 'rspath'
+
 
 # DSC resources to export from this module
 # DscResourcesToExport = @()

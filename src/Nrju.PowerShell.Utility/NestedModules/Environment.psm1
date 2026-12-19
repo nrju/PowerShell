@@ -182,8 +182,3 @@ function Reset-PathEnvironmentVariable {
         Set-ItemProperty $regKeyPath -Name 'Path' -Value $userPathValue -Type ExpandString
     }
 }
-
-Set-Alias genv Get-EnvironmentVariable
-Set-Alias senv Set-EnvironmentVariable
-Set-Alias renv Remove-EnvironmentVariable
-Set-Alias rspath Reset-PathEnvironmentVariable
