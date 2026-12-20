@@ -159,10 +159,3 @@ function Update-ContentEolToDos {
         $Path | Update-ContentEol -Eol 'Dos'
     }
 }
-
-Set-Alias fdiff Compare-Content
-Set-Alias udc Update-Content
-Set-Alias sed Update-Content
-Set-Alias udeol Update-ContentEol
-Set-Alias dos2unix Update-ContentEolToUnix
-Set-Alias unix2dos Update-ContentEolToDos
