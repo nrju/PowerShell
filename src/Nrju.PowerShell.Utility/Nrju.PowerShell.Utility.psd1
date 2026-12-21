@@ -72,7 +72,8 @@ NestedModules = `
     'NestedModules/Jellyfin.psm1',
     'NestedModules/VSCode.psm1',
     'NestedModules/Environment.psm1',
-    'NestedModules/Content.psm1'
+    'NestedModules/Content.psm1',
+    'NestedModules/Registry.psm1'
 
 # Functions to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no functions to export.
 FunctionsToExport = `
@@ -87,7 +88,9 @@ FunctionsToExport = `
         'Reset-PathEnvironmentVariable',
     # Content
     'Compare-Content', 'Update-Content', 'Update-Content', 'Update-ContentEol',
-        'Update-ContentEolToUnix', 'Update-ContentEolToDos'
+        'Update-ContentEolToUnix', 'Update-ContentEolToDos',
+    # Registry
+    'ConvertTo-RegFileString'
 
 
 # Cmdlets to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no cmdlets to export.
